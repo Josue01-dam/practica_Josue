@@ -1,1 +1,2 @@
 Primer cambio desde mejora-interfaz
+Segundo cambio de interfaz.txt
